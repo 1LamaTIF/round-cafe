@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+requests
+langchain-groq
+langgraph
+streamlit
+python-dotenv 
